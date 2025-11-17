@@ -1,0 +1,13 @@
+config.toml
+*DS_Store
+*.log
+.air.toml
+__debug_bin686411863
+main
+firebase_service_account.json
+mobile
+docs
+makedocs.sh
+todo.txt
+sonar-project.properties
+error.json
